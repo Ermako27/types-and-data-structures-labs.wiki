@@ -1,1 +1,1 @@
-Welcome to the types-and-data-structures-labs wiki!
+["Long" arithmetic. Data type - array (lab 1)](lab_01)
